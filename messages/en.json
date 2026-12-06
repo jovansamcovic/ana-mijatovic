@@ -1,0 +1,151 @@
+{
+  "Metadata": {
+    "title": "Dr Ana Mijatović — psychotherapist, Kragujevac",
+    "shareTitle": "How are you, really? — psychotherapy in Kragujevac",
+    "description": "Psychodynamic psychotherapy for adults, couples and adolescents in Kragujevac, Serbia. Dr Ana Mijatović, medical doctor and psychotherapist. A first conversation with no obligation to continue.",
+    "keywords": [
+      "psychotherapist Kragujevac",
+      "psychotherapy Serbia",
+      "psychodynamic psychotherapy",
+      "anxiety",
+      "depression",
+      "panic attacks",
+      "couples therapy",
+      "adolescents",
+      "Ana Mijatović"
+    ],
+    "openGraph": {
+      "description": "You don't have to know what's wrong. It's enough to know how you feel.",
+      "imageAlt": "Logo: two facing profiles form a brain"
+    }
+  },
+  "Header": {
+    "homeLabel": "Dr Ana Mijatović — home",
+    "role": "Psychotherapist · Kragujevac",
+    "navLabel": "Main navigation",
+    "nav": {
+      "feelings": "How you feel",
+      "approach": "Approach",
+      "firstSession": "First session",
+      "faq": "Questions"
+    },
+    "cta": "Book a talk",
+    "languageLabel": "Language"
+  },
+  "Hero": {
+    "line1": "How",
+    "line2": "are you,",
+    "accent": "really?",
+    "lead": "You don't have to know <em>what</em> is wrong. It's enough to know <em>how</em> you feel. The rest we discover together.",
+    "primary": "Find your sentence ↓"
+  },
+  "Feelings": {
+    "label": "Which sentence sounds like you?",
+    "hint": "Tap one — I'll answer as I would at a first meeting",
+    "cta": "Let's talk about it",
+    "items": [
+      {
+        "text": "I wake up tired and nothing brings me joy anymore.",
+        "area": "Depression",
+        "reply": "Not as a label, but as a sign that something in you is asking for attention.",
+        "how": "Together we look for what lies beneath the tiredness: losses, buried anger, expectations that wear you out. Once that is understood, energy slowly starts to return."
+      },
+      {
+        "text": "My heart races for no reason and my thoughts won't stop.",
+        "area": "Anxiety · panic attacks",
+        "reply": "Sometimes the body sounds the alarm before the mind understands why.",
+        "how": "As a doctor, I first check whether there is a medical side to it. Then we explore what the fear is really afraid of, so you don't just have to endure it."
+      },
+      {
+        "text": "We fight over little things and no longer hear each other.",
+        "area": "Couples and marriage",
+        "reply": "Little things are rarely little. They usually carry something older and bigger.",
+        "how": "I work with couples and individuals: so that each of you hears what the other is really saying, and what you each repeat from your own history."
+      },
+      {
+        "text": "I avoid places and people, and I don't even know why.",
+        "area": "Phobias · obsessive thoughts",
+        "reply": "Avoiding was a way to protect yourself. Over time it became a prison.",
+        "how": "Slowly, without pressure, we understand what the fear is guarding, and how the world can become bigger again."
+      },
+      {
+        "text": "My child has changed and I don't know how to reach them.",
+        "area": "Adolescence",
+        "reply": "Growing up is sometimes a crisis for the whole family, not only the child.",
+        "how": "I work with adolescents and with parents: your child gets a space of their own, and you get an understanding of what they are going through."
+      },
+      {
+        "text": "Everything looks fine, but I'm not.",
+        "area": "Understanding yourself",
+        "reply": "You don't need a diagnosis to deserve to be heard.",
+        "how": "Therapy is also for those who want to understand themselves, their choices and relationships better. It is a search for the truth about yourself."
+      }
+    ]
+  },
+  "YouAndMe": {
+    "you": "You",
+    "youText": "come with tiredness, fear, an argument, a question with no answer. Or just a feeling that something isn't right.",
+    "me": "Me",
+    "meIntro": "I bring three things:",
+    "points": [
+      {
+        "title": "A doctor's knowledge.",
+        "text": "I understand both body and mind, and I know when a racing heart or insomnia also needs a medical check."
+      },
+      {
+        "title": "Depth.",
+        "text": "Psychodynamic work goes to the roots, for those for whom tips and techniques weren't enough."
+      },
+      {
+        "title": "Time.",
+        "text": "No rush and no ready-made answers. The insights come from you."
+      }
+    ],
+    "markLabel": "Logo: two facing profiles form a brain"
+  },
+  "Band": {
+    "text": "Between <em>you</em> and <em>me</em>, what heals takes shape: the relationship.",
+    "note": "That's why the logo holds two faces, face to face. At first glance a brain, at second two people, like Dalí's double images."
+  },
+  "FirstSession": {
+    "title": "A first conversation. <em>No obligation</em> to continue.",
+    "stats": [
+      { "value": "[50]", "label": "minutes, in person in Kragujevac" },
+      { "value": "[PRICE]", "label": "dinars, no hidden costs" },
+      { "value": "0", "label": "obligations after the first meeting" }
+    ],
+    "bookOnline": "Book online",
+    "call": "Call",
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "bookingNote": "An online booking is a request: I confirm it personally, by the next working day at the latest."
+  },
+  "Faq": {
+    "title": "Questions people don't ask out loud",
+    "items": [
+      {
+        "q": "Am I “bad enough” for therapy?",
+        "a": "There is no threshold. If you are thinking about therapy, that is already reason enough to talk."
+      },
+      {
+        "q": "What if someone sees me?",
+        "a": "The practice has no waiting room, and I schedule sessions so clients don't run into each other. Everything stays between us."
+      },
+      {
+        "q": "Will I have to take medication?",
+        "a": "Psychotherapy is a conversation, not a prescription. If I think a psychiatric assessment would also help you, I'll tell you openly and explain why."
+      },
+      {
+        "q": "How long will it take?",
+        "a": "Weeks, months, sometimes years. The process sets the pace, not the calendar, and we agree on it together."
+      }
+    ]
+  },
+  "Footer": {
+    "kicker": "The first step is a single call.",
+    "role": "medical doctor and psychotherapist",
+    "hours": "Mon–Fri 9am–9pm",
+    "copyright": "© {year} Dr Ana Mijatović"
+  }
+}

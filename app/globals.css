@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #fbfaf6;
+  --color-sand: #e9dfcc;
+  --color-sand-300: #dcd3c4;
+  --color-forest: #26332f;
+  --color-forest-700: #34453f;
+  --color-forest-line: #44524b;
+  --color-saffron: #e8a33d;
+  --color-saffron-300: #efb862;
+  --color-amber: #a0612e;
+  --color-sky: #c9d6db;
+  --color-sage-200: #dde2de;
+  --color-sage-400: #8c9a92;
+  --color-sage-500: #7f8c85;
+  --color-muted: #56615c;
+
+  --font-serif: var(--font-instrument), "Times New Roman", serif;
+  --font-sans: var(--font-jost), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--color-ivory);
+}
+
+body {
+  margin: 0;
+  background: var(--color-ivory);
+  color: var(--color-forest);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--color-saffron);
+  color: var(--color-forest);
+}
+
+summary {
+  cursor: pointer;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-sign {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

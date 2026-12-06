@@ -1,0 +1,151 @@
+{
+  "Metadata": {
+    "title": "Dr Ana Mijatović — psihoterapeut, Kragujevac",
+    "shareTitle": "Kako vam je? — psihoterapija u Kragujevcu",
+    "description": "Psihodinamska psihoterapija za odrasle, parove i adolescente u Kragujevcu. Dr Ana Mijatović, lekar i psihoterapeut. Prvi razgovor bez obaveze da nastavite.",
+    "keywords": [
+      "psihoterapeut Kragujevac",
+      "psihoterapija Kragujevac",
+      "psihodinamska psihoterapija",
+      "anksioznost",
+      "depresija",
+      "panični napadi",
+      "partnerski problemi",
+      "adolescencija",
+      "Ana Mijatović"
+    ],
+    "openGraph": {
+      "description": "Ne morate znati šta vam je. Dovoljno je da znate kako vam je.",
+      "imageAlt": "Znak: dva profila okrenuta jedan prema drugom čine mozak"
+    }
+  },
+  "Header": {
+    "homeLabel": "Dr Ana Mijatović — početna",
+    "role": "Psihoterapeut · Kragujevac",
+    "navLabel": "Glavna navigacija",
+    "nav": {
+      "feelings": "Kako vam je",
+      "approach": "Pristup",
+      "firstSession": "Prvi razgovor",
+      "faq": "Pitanja"
+    },
+    "cta": "Zakaži razgovor",
+    "languageLabel": "Jezik"
+  },
+  "Hero": {
+    "line1": "Kako",
+    "line2": "vam",
+    "accent": "je?",
+    "lead": "Ne morate znati <em>šta</em> vam je. Dovoljno je da znate <em>kako</em> vam je. Ostalo otkrivamo zajedno.",
+    "primary": "Pronađite svoju rečenicu ↓"
+  },
+  "Feelings": {
+    "label": "Koja rečenica zvuči kao vi?",
+    "hint": "Dodirnite — odgovaram kao na prvom susretu",
+    "cta": "Razgovarajmo o tome",
+    "items": [
+      {
+        "text": "Budim se umorno i ništa me više ne raduje.",
+        "area": "Depresija",
+        "reply": "Ne kao etiketa, nego kao znak da nešto u vama traži pažnju.",
+        "how": "Zajedno tražimo šta se krije ispod umora: gubitke, potisnut bes, očekivanja koja iscrpljuju. Kada se to razume, energija polako počinje da se vraća."
+      },
+      {
+        "text": "Srce mi lupa bez razloga, a misli ne staju.",
+        "area": "Anksioznost · panični napadi",
+        "reply": "Telo ponekad zazvoni na uzbunu pre nego što razum shvati zašto.",
+        "how": "Kao lekar, prvo proveravam da li postoji i medicinski razlog. Onda istražujemo čega se strah zapravo plaši, da ne biste morali samo da ga trpite."
+      },
+      {
+        "text": "Svađamo se oko sitnica i više se ne čujemo.",
+        "area": "Partnerski i bračni odnosi",
+        "reply": "Sitnice su retko sitnice. Obično nose nešto starije i veće.",
+        "how": "Radim sa parovima i pojedincima: da svako čuje šta drugi zaista kaže i šta ponavlja iz sopstvene istorije."
+      },
+      {
+        "text": "Izbegavam mesta i ljude, a ne znam zašto.",
+        "area": "Fobije · opsesivne misli",
+        "reply": "Izbegavanje je bila zaštita. Vremenom je postalo zatvor.",
+        "how": "Polako, bez prisile, razumemo šta strah čuva i kako da svet ponovo postane veći."
+      },
+      {
+        "text": "Moje dete se promenilo i ne znam kako da mu priđem.",
+        "area": "Adolescencija",
+        "reply": "Odrastanje je ponekad kriza cele porodice, ne samo deteta.",
+        "how": "Radim sa adolescentima i sa roditeljima: dete dobija svoj prostor, a vi razumevanje šta se sa njim dešava."
+      },
+      {
+        "text": "Sve je naizgled u redu, a ja nisam.",
+        "area": "Razumevanje sebe",
+        "reply": "Ne morate imati dijagnozu da biste zaslužili da vas neko sasluša.",
+        "how": "Terapija je i za one koji žele bolje da razumeju sebe, svoje izbore i odnose. To je potraga za istinom o sebi."
+      }
+    ]
+  },
+  "YouAndMe": {
+    "you": "Vi",
+    "youText": "dolazite sa umorom, strahom, svađom, pitanjem bez odgovora. Ili samo sa osećajem da nešto nije kako treba.",
+    "me": "Ja",
+    "meIntro": "dolazim sa tri stvari:",
+    "points": [
+      {
+        "title": "Znanjem lekara.",
+        "text": "Razumem i telo i psihu i znam kada lupanje srca ili nesanica traže i medicinsku procenu."
+      },
+      {
+        "title": "Dubinom.",
+        "text": "Psihodinamski rad ide do uzroka, za one kojima saveti i tehnike nisu bili dovoljni."
+      },
+      {
+        "title": "Vremenom.",
+        "text": "Bez žurbe i bez gotovih rešenja. Uvidi dolaze od vas."
+      }
+    ],
+    "markLabel": "Znak: dva profila okrenuta jedan prema drugom čine mozak"
+  },
+  "Band": {
+    "text": "Između <em>vas</em> i <em>mene</em> nastaje ono što leči: odnos.",
+    "note": "Zato su u znaku dva lica, licem u lice. Na prvi pogled mozak, na drugi dvoje ljudi, kao u Dalijevim dvostrukim slikama."
+  },
+  "FirstSession": {
+    "title": "Prvi razgovor. <em>Bez obaveze</em> da nastavite.",
+    "stats": [
+      { "value": "[50]", "label": "minuta, uživo u Kragujevcu" },
+      { "value": "[CENA]", "label": "dinara, bez skrivenih troškova" },
+      { "value": "0", "label": "obaveza posle prvog susreta" }
+    ],
+    "bookOnline": "Zakaži online",
+    "call": "Pozovite",
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "email": "E-mail",
+    "bookingNote": "Termin zakazan online je zahtev: potvrdiću ga lično, najkasnije narednog radnog dana."
+  },
+  "Faq": {
+    "title": "Pitanja koja se ne postavljaju naglas",
+    "items": [
+      {
+        "q": "Da li mi je „dovoljno loše“?",
+        "a": "Ne postoji prag. Ako razmišljate o terapiji, to je već dovoljan razlog za razgovor."
+      },
+      {
+        "q": "Šta ako me neko vidi?",
+        "a": "Ordinacija nema čekaonicu, a termine raspoređujem tako da se klijenti ne sreću. Sve ostaje među nama."
+      },
+      {
+        "q": "Da li ću morati da pijem lekove?",
+        "a": "Psihoterapija je razgovor, ne recept. Ako procenim da bi vam koristio i pregled psihijatra, reći ću vam otvoreno i zašto."
+      },
+      {
+        "q": "Koliko će trajati?",
+        "a": "Nedeljama, mesecima, ponekad godinama. Tempo određuje proces, ne kalendar, i dogovaramo ga zajedno."
+      }
+    ]
+  },
+  "Footer": {
+    "kicker": "Prvi korak je jedan poziv.",
+    "role": "lekar i psihoterapeut",
+    "hours": "pon–pet 9–21 h",
+    "copyright": "© {year} Dr Ana Mijatović"
+  }
+}
