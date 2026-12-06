@@ -6,7 +6,7 @@ import { getMessages, getTranslations, setRequestLocale } from "next-intl/server
 
 import "../globals.css";
 import { routing } from "@/src/i18n/routing";
-import { CONTACT, SITE_URL } from "@/src/6-shared/config";
+import { CONTACT, SESSION, SITE_URL } from "@/src/6-shared/config";
 
 // Fontovi su hostovani lokalno (app/fonts, OFL licenca): sajt ne šalje zahteve Google-u.
 const instrumentSerif = localFont({
@@ -115,6 +115,7 @@ function LocalBusinessJsonLd({ locale }: { locale: string }) {
       addressCountry: "RS",
     },
     openingHours: "Mo-Fr 09:00-21:00",
+    priceRange: `${SESSION.priceRsd} RSD / ${SESSION.minutes} min`,
     sameAs: [CONTACT.instagram, CONTACT.facebook],
   };
 

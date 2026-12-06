@@ -1,6 +1,6 @@
 import { useTranslations } from "next-intl";
 
-import { BOOKING_URL, CONTACT } from "@/src/6-shared/config";
+import { BOOKING_URL, CONTACT, MAPS_URL } from "@/src/6-shared/config";
 import { PillLink } from "@/src/6-shared/ui/pill-link";
 
 type Stat = { value: string; label: string };
@@ -12,10 +12,11 @@ export default function FirstSession() {
   const stats = t.raw("stats") as Stat[];
 
   return (
-    <section id="prvi-razgovor" className="mx-auto flex max-w-[1400px] scroll-mt-[72px] flex-col gap-14 px-5 py-20 sm:px-8 sm:py-36">
+    <section id="zakazivanje" className="mx-auto flex max-w-[1400px] scroll-mt-[72px] flex-col gap-14 px-5 py-20 sm:px-8 sm:py-36">
       <h2 className="m-0 max-w-[980px] font-serif text-[clamp(48px,6.4vw,104px)] leading-[0.95] font-normal tracking-[-0.03em]">
         {t.rich("title", { em })}
       </h2>
+      <p className="-mt-6 m-0 max-w-[620px] text-[clamp(19px,1.5vw,21px)] leading-[1.55]">{t("lead")}</p>
 
       <dl className="m-0 grid border-t border-forest sm:grid-cols-3">
         {stats.map((stat, index) => (
@@ -60,6 +61,12 @@ export default function FirstSession() {
           </PillLink>
         </div>
         {BOOKING_URL ? <p className="m-0 text-[15px] text-muted">{t("bookingNote")}</p> : null}
+        <p className="m-0 text-[15px]">
+          {CONTACT.street}, {CONTACT.city} ·{" "}
+          <a href={MAPS_URL} target="_blank" rel="noopener noreferrer" className="border-b border-forest hover:text-amber">
+            {t("map")} ↗
+          </a>
+        </p>
       </div>
     </section>
   );

@@ -1,5 +1,7 @@
 import { useTranslations } from "next-intl";
 
+import { Link } from "@/src/i18n/navigation";
+
 type Item = { q: string; a: string };
 
 export default function Faq() {
@@ -27,6 +29,9 @@ export default function Faq() {
             </details>
           ))}
         </div>
+        <Link href="/privatnost" className="self-start border-b border-forest pb-0.5 text-[16px] hover:text-amber">
+          {t("privacyLink")} →
+        </Link>
       </div>
     </section>
   );

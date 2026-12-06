@@ -21,3 +21,19 @@ export const CONTACT = {
   instagram: "https://www.instagram.com/psihoterapija_kg",
   facebook: "https://www.facebook.com/psihoterapijakragujevac",
 } as const;
+
+export const SESSION = {
+  minutes: 60,
+  priceRsd: 4000,
+} as const;
+
+export const MAPS_URL =
+  "https://www.google.com/maps/search/?api=1&query=Branislava+Nu%C5%A1i%C4%87a+8%2C+Kragujevac";
+
+export const METHOD_URL = "https://olicentar.rs/oli-metod/";
+
+/**
+ * Fotografije ordinacije (public/ordinacija/...). Dok je lista prazna,
+ * sekcija „Ordinacija" se ne prikazuje.
+ */
+export const OFFICE_PHOTOS: { src: string; alt: string }[] = [];

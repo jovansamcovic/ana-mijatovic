@@ -46,30 +46,45 @@ messages/sr.json, en.json SAV tekst sajta
 src/
   2-pages/home            sastavlja stranicu
   3-widgets/hero          „Kako vam je?"
+  2-pages/privacy         politika privatnosti (/sr/privatnost/)
   3-widgets/feelings      interaktivne rečenice sa odgovorima (client component)
-  4-features/header       logo, navigacija, CTA, izbor jezika
+  4-features/header       logo, navigacija, CTA, izbor jezika, „pređi na sadržaj"
+  4-features/about-ana    „Upoznajte Anu": portret, biografija, kvalifikacije
+  4-features/process      „Kako radimo zajedno" u četiri koraka
   4-features/you-and-me   „Vi" / „Ja" sa znakom na šavu
   4-features/relationship-band
-  4-features/first-session  ponuda za prvi razgovor i dugmad za kontakt
-  4-features/faq          „Pitanja koja se ne postavljaju naglas"
+  4-features/method       O.L.I. pristup razumljivim jezikom
+  4-features/office       fotografije ordinacije (prikazuje se kad ih dodate)
+  4-features/faq          pitanja, uključujući cenu, online seanse i sa kim radi
+  4-features/first-session  cena, trajanje, format, kontakt i mapa
   4-features/footer       veliki broj telefona
   5-entities/feeling      tip rečenice
   6-shared/config/site.ts kontakt podaci, SITE_URL, BOOKING_URL
   6-shared/ui/brand-mark  logo kao React komponenta (boje i debljina kao props)
   6-shared/ui/pill-link   dugmad
-public/                   logo.svg, favicon, apple-touch-icon, og-image.png
+public/                   portret, logo.svg, favicon, apple-touch-icon, og-image.png
 ```
 
 Kontakt podaci su na jednom mestu: `src/6-shared/config/site.ts`.
 
 ## Pre objavljivanja: šta treba da potvrdi dr Ana
 
-Tekst u `messages/*.json` je predlog. Ovo nije preuzeto sa starog sajta i mora da se proveri:
+Cena (4.000 din), trajanje (60 min) i format (uživo u Kragujevcu ili online) su potvrđeni.
+Tekst u `messages/*.json` je i dalje predlog; ovo treba proveriti:
 
-- [ ] **Cena i trajanje** prvog razgovora: sada stoje kao `[50]` minuta i `[CENA]` dinara (`FirstSession.stats`).
-- [ ] **Diskrecija**: da ordinacija nema čekaonicu i da se klijenti ne sreću (`Faq.items[1]`).
+- [ ] **Lična priča** u sekciji „Upoznajte Anu“: 2–3 rečenice njenim rečima, zašto psihoterapija.
+      Upisuje se u `About.story` (dok je prazno, ne prikazuje se).
+- [ ] **Edukacija i status:** O.L.I. Centar, Beograd. Dodati godinu, status (završena edukacija ili pod supervizijom)
+      i akreditacije, ako ih ima (`About.facts`).
+- [ ] **Ista cena uživo i online** (`Faq.items[1]`).
+- [ ] **Diskrecija:** da ordinacija nema čekaonicu i da se klijenti ne sreću (`Faq.items[4]`).
+- [ ] **Rad sa adolescentima i roditeljima** (`Faq.items[3]`).
 - [ ] **Viber i WhatsApp** na istom broju (`063 386 497`).
 - [ ] **„Kao lekar, prvo proveravam medicinski razlog“** (`Feelings.items[1]`, `YouAndMe.points[0]`).
 - [ ] **Svih šest odgovora** u odeljku sa rečenicama, da budu njenim rečima.
+- [ ] **Opis O.L.I. metode** (`Method`), napisan po sajtu olicentar.rs.
+- [ ] **Politika privatnosti** (`Privacy`): da je pregleda neko ko poznaje Zakon o zaštiti podataka o ličnosti.
+- [ ] **Fotografije ordinacije:** staviti u `public/ordinacija/` i upisati u `OFFICE_PHOTOS`
+      (`src/6-shared/config/site.ts`), pa se sekcija „Ordinacija“ sama pojavljuje.
 - [ ] **Rok potvrde online zahteva** („najkasnije narednog radnog dana“), ako se uključi Cal.com.
 - [ ] **Engleski prevod** (`messages/en.json`).

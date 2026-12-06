@@ -66,7 +66,7 @@ export function FeelingsSelector() {
                   <div className="flex flex-[1_1_340px] flex-col gap-5">
                     <p className="m-0 font-light text-sage-200">{item.how}</p>
                     <div className="flex flex-wrap items-center gap-4">
-                      <PillLink href="#prvi-razgovor" variant="saffron">
+                      <PillLink href="#zakazivanje" variant="saffron">
                         {t("cta")}
                       </PillLink>
                       <span className="text-[13px] tracking-[0.12em] text-sage-400 uppercase">{item.area}</span>

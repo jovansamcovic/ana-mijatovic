@@ -1,5 +1,6 @@
 import { useTranslations } from "next-intl";
 
+import { Link } from "@/src/i18n/navigation";
 import { CONTACT } from "@/src/6-shared/config";
 
 export default function Footer() {
@@ -35,7 +36,12 @@ export default function Footer() {
             </a>
           </span>
         </div>
-        <p className="m-0 text-[13px]">{t("copyright", { year })}</p>
+        <p className="m-0 flex flex-wrap gap-x-6 gap-y-2 text-[13px]">
+          <span>{t("copyright", { year })}</span>
+          <Link href="/privatnost" className="underline underline-offset-4">
+            {t("privacy")}
+          </Link>
+        </p>
       </div>
     </footer>
   );

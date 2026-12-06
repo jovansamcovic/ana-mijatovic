@@ -1,21 +1,32 @@
+"use client";
+
 import { useLocale, useTranslations } from "next-intl";
 
-import { Link } from "@/src/i18n/navigation";
+import { Link, usePathname } from "@/src/i18n/navigation";
 import { routing } from "@/src/i18n/routing";
 import { BrandMark } from "@/src/6-shared/ui/brand-mark";
 
 const NAV = [
   { key: "feelings", href: "#recenice" },
+  { key: "about", href: "#o-meni" },
+  { key: "process", href: "#kako-radimo" },
   { key: "approach", href: "#pristup" },
-  { key: "firstSession", href: "#prvi-razgovor" },
-  { key: "faq", href: "#pitanja" },
+  { key: "booking", href: "#zakazivanje" },
 ] as const;
 
 export default function Header() {
   const t = useTranslations("Header");
   const locale = useLocale();
+  const pathname = usePathname();
 
   return (
+    <>
+    <a
+      href="#sadrzaj"
+      className="sr-only z-[60] rounded-full bg-forest px-5 py-3 text-ivory focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+    >
+      {t("skip")}
+    </a>
     <header className="sticky top-0 z-50 border-b border-forest/10 bg-ivory/90 backdrop-blur-md">
       <div className="mx-auto flex h-[72px] max-w-[1400px] items-center justify-between gap-4 px-5 sm:px-8">
         <Link href="/" aria-label={t("homeLabel")} className="flex items-center gap-3">
@@ -29,7 +40,7 @@ export default function Header() {
         </Link>
 
         <div className="flex items-center gap-3 lg:gap-8">
-          <nav aria-label={t("navLabel")} className="hidden items-center gap-7 text-[15px] lg:flex">
+          <nav aria-label={t("navLabel")} className="hidden items-center gap-6 text-[15px] xl:flex">
             {NAV.map((item) => (
               <a key={item.key} href={item.href} className="transition-colors hover:text-amber">
                 {t(`nav.${item.key}`)}
@@ -38,7 +49,7 @@ export default function Header() {
           </nav>
 
           <a
-            href="#prvi-razgovor"
+            href="#zakazivanje"
             className="hidden min-h-11 items-center rounded-full bg-forest px-5 text-[15px] text-ivory transition-colors hover:bg-forest-700 sm:inline-flex"
           >
             {t("cta")}
@@ -48,7 +59,7 @@ export default function Header() {
             {routing.locales.map((code) => (
               <Link
                 key={code}
-                href="/"
+                href={pathname}
                 locale={code}
                 aria-current={code === locale ? "page" : undefined}
                 className={[
@@ -63,5 +74,6 @@ export default function Header() {
         </div>
       </div>
     </header>
+    </>
   );
 }

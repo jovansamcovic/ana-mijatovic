@@ -2,7 +2,7 @@
   "Metadata": {
     "title": "Dr Ana Mijatović — psihoterapeut, Kragujevac",
     "shareTitle": "Kako vam je? — psihoterapija u Kragujevcu",
-    "description": "Psihodinamska psihoterapija za odrasle, parove i adolescente u Kragujevcu. Dr Ana Mijatović, lekar i psihoterapeut. Prvi razgovor bez obaveze da nastavite.",
+    "description": "Psihoterapeut u Kragujevcu i online. Dr Ana Mijatović, doktorka medicine i psihoterapeut O.L.I. integrativnog psihodinamskog pravca. Odrasli, parovi i adolescenti. Seansa 60 minuta, 4.000 dinara.",
     "keywords": [
       "psihoterapeut Kragujevac",
       "psihoterapija Kragujevac",
@@ -12,7 +12,10 @@
       "panični napadi",
       "partnerski problemi",
       "adolescencija",
-      "Ana Mijatović"
+      "Ana Mijatović",
+      "psihoterapeut online",
+      "O.L.I. metoda",
+      "integrativna psihodinamska psihoterapija"
     ],
     "openGraph": {
       "description": "Ne morate znati šta vam je. Dovoljno je da znate kako vam je.",
@@ -20,14 +23,16 @@
     }
   },
   "Header": {
+    "skip": "Pređi na sadržaj",
     "homeLabel": "Dr Ana Mijatović — početna",
     "role": "Psihoterapeut · Kragujevac",
     "navLabel": "Glavna navigacija",
     "nav": {
       "feelings": "Kako vam je",
+      "about": "O meni",
+      "process": "Kako radimo",
       "approach": "Pristup",
-      "firstSession": "Prvi razgovor",
-      "faq": "Pitanja"
+      "booking": "Cena i termini"
     },
     "cta": "Zakaži razgovor",
     "languageLabel": "Jezik"
@@ -42,7 +47,7 @@
   "Feelings": {
     "label": "Koja rečenica zvuči kao vi?",
     "hint": "Dodirnite — odgovaram kao na prvom susretu",
-    "cta": "Razgovarajmo o tome",
+    "cta": "Zakažite razgovor",
     "items": [
       {
         "text": "Budim se umorno i ništa me više ne raduje.",
@@ -94,7 +99,7 @@
       },
       {
         "title": "Dubinom.",
-        "text": "Psihodinamski rad ide do uzroka, za one kojima saveti i tehnike nisu bili dovoljni."
+        "text": "Psihodinamski pristup istražuje dublje emocionalne obrasce i iskustva koja utiču na to kako danas doživljavate sebe i druge."
       },
       {
         "title": "Vremenom.",
@@ -108,36 +113,60 @@
     "note": "Zato su u znaku dva lica, licem u lice. Na prvi pogled mozak, na drugi dvoje ljudi, kao u Dalijevim dvostrukim slikama."
   },
   "FirstSession": {
-    "title": "Prvi razgovor. <em>Bez obaveze</em> da nastavite.",
+    "title": "Seansa traje 60 minuta. <em>Uživo ili online.</em>",
+    "lead": "Prvi susret je upoznavanje: zajedno procenjujemo da li vam ovakav način rada odgovara.",
     "stats": [
-      { "value": "[50]", "label": "minuta, uživo u Kragujevcu" },
-      { "value": "[CENA]", "label": "dinara, bez skrivenih troškova" },
-      { "value": "0", "label": "obaveza posle prvog susreta" }
+      {
+        "value": "60",
+        "label": "minuta traje seansa"
+      },
+      {
+        "value": "4.000",
+        "label": "dinara po seansi"
+      },
+      {
+        "value": "uživo",
+        "label": "u Kragujevcu ili online"
+      }
     ],
     "bookOnline": "Zakaži online",
     "call": "Pozovite",
     "viber": "Viber",
     "whatsapp": "WhatsApp",
     "email": "E-mail",
+    "map": "Ordinacija na mapi",
     "bookingNote": "Termin zakazan online je zahtev: potvrdiću ga lično, najkasnije narednog radnog dana."
   },
   "Faq": {
     "title": "Pitanja koja se ne postavljaju naglas",
+    "privacyLink": "Kako čuvam vaše podatke",
     "items": [
       {
         "q": "Da li mi je „dovoljno loše“?",
         "a": "Ne postoji prag. Ako razmišljate o terapiji, to je već dovoljan razlog za razgovor."
       },
       {
+        "q": "Koliko košta i koliko traje seansa?",
+        "a": "Seansa traje 60 minuta i košta 4.000 dinara, i uživo i online."
+      },
+      {
+        "q": "Da li su moguće online seanse?",
+        "a": "Da. Online seansa ima isti okvir kao susret uživo. Važno je samo da imate mirno mesto gde vas niko ne prekida i ne čuje."
+      },
+      {
+        "q": "Sa kim radite?",
+        "a": "Sa odraslima, parovima i adolescentima. Kada radim sa adolescentima, uključujem i roditelje onoliko koliko je potrebno, uz poštovanje detetovog prostora."
+      },
+      {
         "q": "Šta ako me neko vidi?",
-        "a": "Ordinacija nema čekaonicu, a termine raspoređujem tako da se klijenti ne sreću. Sve ostaje među nama."
+        "a": "Ordinacija nema čekaonicu, a termine raspoređujem tako da se klijenti ne sreću. Sve što kažete ostaje među nama."
       },
       {
         "q": "Da li ću morati da pijem lekove?",
         "a": "Psihoterapija je razgovor, ne recept. Ako procenim da bi vam koristio i pregled psihijatra, reći ću vam otvoreno i zašto."
       },
       {
-        "q": "Koliko će trajati?",
+        "q": "Koliko dugo traje terapija?",
         "a": "Nedeljama, mesecima, ponekad godinama. Tempo određuje proces, ne kalendar, i dogovaramo ga zajedno."
       }
     ]
@@ -146,6 +175,120 @@
     "kicker": "Prvi korak je jedan poziv.",
     "role": "lekar i psihoterapeut",
     "hours": "pon–pet 9–21 h",
-    "copyright": "© {year} Dr Ana Mijatović"
+    "copyright": "© {year} Dr Ana Mijatović",
+    "privacy": "Politika privatnosti"
+  },
+  "About": {
+    "kicker": "Upoznajte Anu",
+    "name": "Dr Ana Mijatović",
+    "role": "doktorka medicine i psihoterapeut",
+    "photoAlt": "Dr Ana Mijatović, portret",
+    "intro": "Doktorka sam medicine i psihoterapeut iz Kragujevca. Terapiju vidim kao zajedničku potragu za istinom o sebi: vi otkrivate, ja vas pratim, postavljam pitanja i pomažem da vidite ono što je teško videti sam.",
+    "story": "",
+    "quote": "Nema čarobnog štapića. Moja uloga nije da vam dam odgovor, nego da vam pomognem da do njega dođete.",
+    "factsLabel": "Kvalifikacije i rad",
+    "facts": [
+      {
+        "label": "Obrazovanje",
+        "value": "Medicinski fakultet u Kragujevcu, 2005."
+      },
+      {
+        "label": "Pravac",
+        "value": "O.L.I. integrativna psihodinamska psihoterapija"
+      },
+      {
+        "label": "Edukacija",
+        "value": "O.L.I. Centar za integrativnu psihodinamsku psihoterapiju, Beograd"
+      },
+      {
+        "label": "Radim sa",
+        "value": "odraslima, parovima i adolescentima"
+      },
+      {
+        "label": "Seanse",
+        "value": "uživo u Kragujevcu i online"
+      },
+      {
+        "label": "Ranije prezime",
+        "value": "Stanojević"
+      }
+    ]
+  },
+  "Process": {
+    "title": "Kako radimo <em>zajedno</em>",
+    "lead": "Šta možete da očekujete, korak po korak.",
+    "steps": [
+      {
+        "title": "Javite se",
+        "text": "Telefonom, Viberom, WhatsAppom ili mejlom. Dogovaramo termin, uživo u Kragujevcu ili online."
+      },
+      {
+        "title": "Prvi susret",
+        "text": "Traje 60 minuta. Pričamo o tome šta vas dovodi, kako vam je i šta biste želeli da se promeni. Vi određujete tempo i koliko želite da kažete."
+      },
+      {
+        "title": "Dogovor",
+        "text": "Zajedno procenjujemo da li vam ovakav način rada odgovara i dogovaramo okvir: koliko često se viđamo i u kom obliku."
+      },
+      {
+        "title": "Rad na seansama",
+        "text": "Istražujemo ono što donosite (odnose, posao, ljubav, gubitke) i obrasce kroz koje doživljavate sebe i druge. Promena dolazi postepeno, iz razumevanja."
+      }
+    ],
+    "note": "Ishod terapije ne može se unapred obećati. Ono što mogu da obećam jeste pažljiv, poverljiv odnos u kome se promena gradi."
+  },
+  "Method": {
+    "kicker": "Terapijski pristup",
+    "title": "O.L.I. metoda: <em>otkrivanje lične istine</em>",
+    "acronym": "O.L.I. znači Otkrivanje Lične Istine otklanjanjem lažnih informacija. To je integrativna psihodinamska psihoterapija, utemeljena u psihoanalitičkoj tradiciji.",
+    "levels": [
+      {
+        "title": "Šta donosite",
+        "text": "Ono o čemu želite da govorite: događaje, odnose, ljubav, posao, gubitke."
+      },
+      {
+        "title": "Kako to doživljavate",
+        "text": "Obrasce po kojima organizujete svoje iskustvo i emocionalne reakcije, često bez svesti o njima."
+      }
+    ],
+    "growth": "Cilj nije samo razumevanje, već razvoj unutrašnjih kapaciteta: da lakše podnesete frustraciju i pomešana osećanja, da sebe i druge vidite celovitije, da imate više volje i inicijative u ljubavi i radu.",
+    "integration": "Tehnike iz drugih pravaca koristim samo kada konkretno pomažu vašem razvoju, a ne kao mešavinu metoda.",
+    "link": "Više o O.L.I. metodi"
+  },
+  "Office": {
+    "title": "Ordinacija",
+    "lead": "Mirno mesto u centru Kragujevca."
+  },
+  "Privacy": {
+    "metaTitle": "Politika privatnosti — Dr Ana Mijatović",
+    "back": "← Nazad na početnu",
+    "title": "Politika privatnosti",
+    "updated": "Poslednja izmena: decembar 2026.",
+    "sections": [
+      {
+        "h": "Ko obrađuje podatke",
+        "p": "Rukovalac podacima je Dr Ana Mijatović, Branislava Nušića 8/1, 34000 Kragujevac, psihoterapija.drana@gmail.com."
+      },
+      {
+        "h": "Šta ovaj sajt prikuplja",
+        "p": "Sajt nema formu za opisivanje ličnih teškoća i ne koristi kolačiće za praćenje ni oglašavanje. Čuva se samo kolačić koji pamti izabrani jezik. Hosting servis može da beleži tehničke podatke o pristupu (npr. IP adresu) radi bezbednosti i rada sajta."
+      },
+      {
+        "h": "Kada me kontaktirate",
+        "p": "Ime i kontakt koje ostavite telefonom, porukom ili mejlom koristim isključivo za dogovor oko termina. Ne prosleđujem ih trećim licima i ne koristim ih za reklame."
+      },
+      {
+        "h": "Online zakazivanje",
+        "p": "Ako zakazujete preko online kalendara, podatke (ime, kontakt, termin) obrađuje i servis za zakazivanje u moje ime. U formi za zakazivanje nikada ne tražim razlog dolaska."
+      },
+      {
+        "h": "Poverljivost terapije",
+        "p": "Sve što se kaže na seansama zaštićeno je profesionalnom tajnom. Beleške sa seansi, ako ih vodim, čuvam odvojeno i zaštićeno."
+      },
+      {
+        "h": "Vaša prava",
+        "p": "U skladu sa Zakonom o zaštiti podataka o ličnosti imate pravo da tražite uvid u svoje podatke, njihovu ispravku ili brisanje, kao i da podnesete pritužbu Povereniku za informacije od javnog značaja i zaštitu podataka o ličnosti. Za sve zahteve pišite na psihoterapija.drana@gmail.com."
+      }
+    ]
   }
 }

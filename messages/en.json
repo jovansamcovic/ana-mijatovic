@@ -2,7 +2,7 @@
   "Metadata": {
     "title": "Dr Ana Mijatović — psychotherapist, Kragujevac",
     "shareTitle": "How are you, really? — psychotherapy in Kragujevac",
-    "description": "Psychodynamic psychotherapy for adults, couples and adolescents in Kragujevac, Serbia. Dr Ana Mijatović, medical doctor and psychotherapist. A first conversation with no obligation to continue.",
+    "description": "Psychotherapist in Kragujevac, Serbia, and online. Dr Ana Mijatović, medical doctor and O.L.I. integrative psychodynamic psychotherapist. Adults, couples and adolescents. 60-minute sessions, 4,000 RSD.",
     "keywords": [
       "psychotherapist Kragujevac",
       "psychotherapy Serbia",
@@ -12,7 +12,10 @@
       "panic attacks",
       "couples therapy",
       "adolescents",
-      "Ana Mijatović"
+      "Ana Mijatović",
+      "online psychotherapy",
+      "O.L.I. method",
+      "integrative psychodynamic psychotherapy"
     ],
     "openGraph": {
       "description": "You don't have to know what's wrong. It's enough to know how you feel.",
@@ -20,14 +23,16 @@
     }
   },
   "Header": {
+    "skip": "Skip to content",
     "homeLabel": "Dr Ana Mijatović — home",
     "role": "Psychotherapist · Kragujevac",
     "navLabel": "Main navigation",
     "nav": {
       "feelings": "How you feel",
+      "about": "About me",
+      "process": "How we work",
       "approach": "Approach",
-      "firstSession": "First session",
-      "faq": "Questions"
+      "booking": "Fees & booking"
     },
     "cta": "Book a talk",
     "languageLabel": "Language"
@@ -42,7 +47,7 @@
   "Feelings": {
     "label": "Which sentence sounds like you?",
     "hint": "Tap one — I'll answer as I would at a first meeting",
-    "cta": "Let's talk about it",
+    "cta": "Book a conversation",
     "items": [
       {
         "text": "I wake up tired and nothing brings me joy anymore.",
@@ -94,7 +99,7 @@
       },
       {
         "title": "Depth.",
-        "text": "Psychodynamic work goes to the roots, for those for whom tips and techniques weren't enough."
+        "text": "The psychodynamic approach explores deeper emotional patterns and experiences that shape how you see yourself and others today."
       },
       {
         "title": "Time.",
@@ -108,25 +113,49 @@
     "note": "That's why the logo holds two faces, face to face. At first glance a brain, at second two people, like Dalí's double images."
   },
   "FirstSession": {
-    "title": "A first conversation. <em>No obligation</em> to continue.",
+    "title": "Sessions last 60 minutes. <em>In person or online.</em>",
+    "lead": "The first meeting is a chance to get to know each other: together we assess whether this way of working suits you.",
     "stats": [
-      { "value": "[50]", "label": "minutes, in person in Kragujevac" },
-      { "value": "[PRICE]", "label": "dinars, no hidden costs" },
-      { "value": "0", "label": "obligations after the first meeting" }
+      {
+        "value": "60",
+        "label": "minutes per session"
+      },
+      {
+        "value": "4,000",
+        "label": "dinars per session"
+      },
+      {
+        "value": "in person",
+        "label": "in Kragujevac, or online"
+      }
     ],
     "bookOnline": "Book online",
     "call": "Call",
     "viber": "Viber",
     "whatsapp": "WhatsApp",
     "email": "E-mail",
+    "map": "Practice on the map",
     "bookingNote": "An online booking is a request: I confirm it personally, by the next working day at the latest."
   },
   "Faq": {
     "title": "Questions people don't ask out loud",
+    "privacyLink": "How I protect your data",
     "items": [
       {
         "q": "Am I “bad enough” for therapy?",
         "a": "There is no threshold. If you are thinking about therapy, that is already reason enough to talk."
+      },
+      {
+        "q": "How much does a session cost and how long is it?",
+        "a": "A session lasts 60 minutes and costs 4,000 dinars, both in person and online."
+      },
+      {
+        "q": "Are online sessions possible?",
+        "a": "Yes. An online session has the same frame as meeting in person. You just need a quiet place where no one interrupts or overhears you."
+      },
+      {
+        "q": "Who do you work with?",
+        "a": "Adults, couples and adolescents. When working with adolescents, I involve parents as much as needed, while respecting the young person's own space."
       },
       {
         "q": "What if someone sees me?",
@@ -137,7 +166,7 @@
         "a": "Psychotherapy is a conversation, not a prescription. If I think a psychiatric assessment would also help you, I'll tell you openly and explain why."
       },
       {
-        "q": "How long will it take?",
+        "q": "How long does therapy take?",
         "a": "Weeks, months, sometimes years. The process sets the pace, not the calendar, and we agree on it together."
       }
     ]
@@ -146,6 +175,120 @@
     "kicker": "The first step is a single call.",
     "role": "medical doctor and psychotherapist",
     "hours": "Mon–Fri 9am–9pm",
-    "copyright": "© {year} Dr Ana Mijatović"
+    "copyright": "© {year} Dr Ana Mijatović",
+    "privacy": "Privacy policy"
+  },
+  "About": {
+    "kicker": "Meet Ana",
+    "name": "Dr Ana Mijatović",
+    "role": "medical doctor and psychotherapist",
+    "photoAlt": "Dr Ana Mijatović, portrait",
+    "intro": "I am a medical doctor and psychotherapist from Kragujevac. I see therapy as a shared search for the truth about yourself: you discover, I accompany you, ask questions and help you see what is hard to see alone.",
+    "story": "",
+    "quote": "There is no magic wand. My role is not to give you the answer, but to help you reach it.",
+    "factsLabel": "Qualifications and practice",
+    "facts": [
+      {
+        "label": "Education",
+        "value": "Faculty of Medicine, Kragujevac, 2005"
+      },
+      {
+        "label": "Modality",
+        "value": "O.L.I. integrative psychodynamic psychotherapy"
+      },
+      {
+        "label": "Training",
+        "value": "O.L.I. Centre for Integrative Psychodynamic Psychotherapy, Belgrade"
+      },
+      {
+        "label": "I work with",
+        "value": "adults, couples and adolescents"
+      },
+      {
+        "label": "Sessions",
+        "value": "in person in Kragujevac and online"
+      },
+      {
+        "label": "Former surname",
+        "value": "Stanojević"
+      }
+    ]
+  },
+  "Process": {
+    "title": "How we work <em>together</em>",
+    "lead": "What you can expect, step by step.",
+    "steps": [
+      {
+        "title": "Get in touch",
+        "text": "By phone, Viber, WhatsApp or e-mail. We agree on a time, in person in Kragujevac or online."
+      },
+      {
+        "title": "First meeting",
+        "text": "It lasts 60 minutes. We talk about what brings you, how you feel and what you would like to change. You set the pace and decide how much to share."
+      },
+      {
+        "title": "Agreement",
+        "text": "Together we assess whether this way of working suits you and agree on a frame: how often we meet and in what form."
+      },
+      {
+        "title": "The work",
+        "text": "We explore what you bring (relationships, work, love, loss) and the patterns through which you experience yourself and others. Change comes gradually, from understanding."
+      }
+    ],
+    "note": "The outcome of therapy cannot be promised in advance. What I can promise is a careful, confidential relationship in which change is built."
+  },
+  "Method": {
+    "kicker": "Therapeutic approach",
+    "title": "The O.L.I. method: <em>discovering personal truth</em>",
+    "acronym": "O.L.I. stands for the Serbian phrase “discovering personal truth by removing false information”. It is an integrative psychodynamic psychotherapy rooted in the psychoanalytic tradition.",
+    "levels": [
+      {
+        "title": "What you bring",
+        "text": "What you want to talk about: events, relationships, love, work, loss."
+      },
+      {
+        "title": "How you experience it",
+        "text": "The patterns by which you organise your experience and emotional reactions, often without being aware of them."
+      }
+    ],
+    "growth": "The aim is not only understanding but developing inner capacities: tolerating frustration and mixed feelings more easily, seeing yourself and others more wholly, and having more will and initiative in love and work.",
+    "integration": "I use techniques from other approaches only when they concretely support your development, not as a mix of methods.",
+    "link": "More about the O.L.I. method"
+  },
+  "Office": {
+    "title": "The practice",
+    "lead": "A quiet place in the centre of Kragujevac."
+  },
+  "Privacy": {
+    "metaTitle": "Privacy policy — Dr Ana Mijatović",
+    "back": "← Back to home",
+    "title": "Privacy policy",
+    "updated": "Last updated: December 2026.",
+    "sections": [
+      {
+        "h": "Who processes data",
+        "p": "The data controller is Dr Ana Mijatović, Branislava Nušića 8/1, 34000 Kragujevac, Serbia, psihoterapija.drana@gmail.com."
+      },
+      {
+        "h": "What this website collects",
+        "p": "The website has no form for describing personal difficulties and uses no tracking or advertising cookies. Only a cookie remembering your chosen language is stored. The hosting provider may log technical access data (such as IP address) for security and operation."
+      },
+      {
+        "h": "When you contact me",
+        "p": "The name and contact details you leave by phone, message or e-mail are used solely to arrange appointments. They are not shared with third parties or used for advertising."
+      },
+      {
+        "h": "Online booking",
+        "p": "If you book through an online calendar, the booking service also processes your data (name, contact, time) on my behalf. The booking form never asks for your reason for coming."
+      },
+      {
+        "h": "Confidentiality of therapy",
+        "p": "Everything said in sessions is protected by professional confidentiality. Session notes, if kept, are stored separately and securely."
+      },
+      {
+        "h": "Your rights",
+        "p": "Under the Serbian Law on Personal Data Protection you may request access to, correction or deletion of your data, and lodge a complaint with the Commissioner for Information of Public Importance and Personal Data Protection. Send any request to psihoterapija.drana@gmail.com."
+      }
+    ]
   }
 }
