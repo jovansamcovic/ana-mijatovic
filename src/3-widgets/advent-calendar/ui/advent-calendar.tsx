@@ -8,10 +8,9 @@ import { ADVENT } from "@/src/6-shared/config";
 import { AFTER_ADVENT, BEFORE_ADVENT, useAdventDay } from "../model/use-advent-day";
 import { useOpenedDays } from "../model/use-opened-days";
 import styles from "./advent.module.css";
-import { HardDaysSheet } from "./hard-days-sheet";
 import { NoteReveal } from "./note-reveal";
 
-type View = { kind: "none" } | { kind: "note"; day: number; skipEnvelope: boolean } | { kind: "hard" };
+type View = { kind: "none" } | { kind: "note"; day: number; skipEnvelope: boolean };
 
 function noteText(note: AdventNote) {
   return note.kind === "gift" && ADVENT.giftPdfUrl ? GIFT_TEXT_WITH_PDF : note.text;
@@ -106,20 +105,11 @@ export function AdventCalendar() {
             <span className="inline-block size-2.5 rounded-sm border border-[#e3b25b]/50" aria-hidden="true" /> uskoro
           </li>
         </ul>
-
-        <button
-          type="button"
-          onClick={() => setView({ kind: "hard" })}
-          className="mt-2 h-11 self-center rounded-full border border-[#f6ebdd]/40 bg-transparent px-[18px] text-[14px] text-[#f6ebdd] hover:bg-white/5"
-        >
-          Praznici su mi teški
-        </button>
       </div>
 
       {openNote && view.kind === "note" ? (
         <NoteReveal note={openNote} text={noteText(openNote)} skipEnvelope={view.skipEnvelope} onClose={close} />
       ) : null}
-      {view.kind === "hard" ? <HardDaysSheet onClose={close} /> : null}
       {toast ? (
         <div className={styles.toast} role="status">
           {toast.text}

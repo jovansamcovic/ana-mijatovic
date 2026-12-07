@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 
 import { Link } from "@/src/i18n/navigation";
 import { CONTACT } from "@/src/6-shared/config";
+import { MadeWithLove } from "@/src/6-shared/ui/made-with-love";
 
 export default function Footer() {
   const t = useTranslations("Footer");
@@ -41,6 +42,7 @@ export default function Footer() {
           <Link href="/privatnost" className="underline underline-offset-4">
             {t("privacy")}
           </Link>
+          <MadeWithLove className="sm:ml-auto" heartClassName="text-[#b23a48]" />
         </p>
       </div>
     </footer>

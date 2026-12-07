@@ -1,4 +1,4 @@
-import { ADVENT } from "@/src/6-shared/config";
+import { AUTHOR } from "@/src/6-shared/config";
 
 type Props = {
   className?: string;
@@ -8,12 +8,12 @@ type Props = {
 /** „Made with ♥ by Jovan Samčović“ */
 export function MadeWithLove({ className = "", heartClassName = "" }: Props) {
   return (
-    <p className={`m-0 ${className}`}>
+    <span className={className}>
       Made with{" "}
       <span className={heartClassName} role="img" aria-label="love">
         ♥
       </span>{" "}
-      by {ADVENT.author}
-    </p>
+      by {AUTHOR}
+    </span>
   );
 }

@@ -1,3 +1,6 @@
+/** Autor sajta, za „Made with ♥ by …“ u footeru. */
+export const AUTHOR = "Jovan Samčović";
+
 export const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.psihoterapija-kg.rs";
 

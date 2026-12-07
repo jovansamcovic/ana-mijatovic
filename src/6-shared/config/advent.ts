@@ -10,7 +10,4 @@ export const ADVENT = {
    * Dok je prazno, 31. decembra se prikazuje poruka bez dugmeta za preuzimanje.
    */
   giftPdfUrl: "",
-  /** Centar Srce — besplatna linija podrške. */
-  helpline: { display: "0800 300 303", href: "tel:0800300303" },
-  author: "Jovan Samčović",
 } as const;
