@@ -33,8 +33,9 @@ function computeAdventDay(): number {
 }
 
 function subscribe(onChange: () => void) {
-  // Kalendar ostaje otvoren preko ponoći → proveravamo datum svakog minuta.
-  const timer = window.setInterval(onChange, 60_000);
+  // Kalendar ostaje otvoren preko ponoći → proveravamo vreme svake sekunde
+  // (React osvežava samo kad se vrednost promeni).
+  const timer = window.setInterval(onChange, 1000);
   document.addEventListener("visibilitychange", onChange);
   return () => {
     window.clearInterval(timer);
@@ -48,4 +49,29 @@ function subscribe(onChange: () => void) {
  */
 export function useAdventDay(): number | null {
   return useSyncExternalStore(subscribe, computeAdventDay, () => null);
+}
+
+function secondsToNextDay(): number {
+  const parts = new Intl.DateTimeFormat("en-GB", {
+    timeZone: ADVENT.timeZone,
+    hour: "numeric",
+    minute: "numeric",
+    second: "numeric",
+    hourCycle: "h23",
+  }).formatToParts(new Date());
+  const get = (type: string) => Number(parts.find((p) => p.type === type)?.value);
+  return 86_400 - (get("hour") * 3600 + get("minute") * 60 + get("second"));
+}
+
+/** Sekunde do ponoći po vremenu u Srbiji, kada se otvara sledeća ceduljica. */
+export function useSecondsToNextDay(): number | null {
+  return useSyncExternalStore(subscribe, secondsToNextDay, () => null);
+}
+
+export function formatCountdown(total: number, withSeconds = true) {
+  const pad = (n: number) => String(n).padStart(2, "0");
+  const h = Math.floor(total / 3600);
+  const m = Math.floor((total % 3600) / 60);
+  const s = total % 60;
+  return withSeconds ? `${pad(h)} : ${pad(m)} : ${pad(s)}` : `${pad(h)}:${pad(m)}`;
 }

@@ -5,12 +5,10 @@ import { useCallback, useEffect, useState } from "react";
 import { ADVENT_NOTES, ADVENT_WEEKS, GIFT_TEXT_WITH_PDF, type AdventNote } from "@/src/5-entities/advent-note";
 import { ADVENT } from "@/src/6-shared/config";
 
-import { AFTER_ADVENT, BEFORE_ADVENT, useAdventDay } from "../model/use-advent-day";
+import { AFTER_ADVENT, BEFORE_ADVENT, formatCountdown, useAdventDay, useSecondsToNextDay } from "../model/use-advent-day";
 import { useOpenedDays } from "../model/use-opened-days";
 import styles from "./advent.module.css";
 import { NoteReveal } from "./note-reveal";
-
-type View = { kind: "none" } | { kind: "note"; day: number; skipEnvelope: boolean };
 
 function noteText(note: AdventNote) {
   return note.kind === "gift" && ADVENT.giftPdfUrl ? GIFT_TEXT_WITH_PDF : note.text;
@@ -19,7 +17,8 @@ function noteText(note: AdventNote) {
 export function AdventCalendar() {
   const today = useAdventDay();
   const { opened, markOpened } = useOpenedDays();
-  const [view, setView] = useState<View>({ kind: "none" });
+  /** Dan čija je ceduljica trenutno otvorena na ekranu. */
+  const [reading, setReading] = useState<number | null>(null);
   const [toast, setToast] = useState<{ text: string; day: number } | null>(null);
 
   useEffect(() => {
@@ -28,39 +27,49 @@ export function AdventCalendar() {
     return () => window.clearTimeout(t);
   }, [toast]);
 
-  const close = useCallback(() => setView({ kind: "none" }), []);
+  const close = useCallback(() => setReading(null), []);
+
+  const inAdvent = today !== null && today >= 1 && today <= 31;
+  const todayOpened = inAdvent && opened.has(today);
 
   const openToday = () => {
-    if (today === null || today < 1 || today > 31) return;
-    setView({ kind: "note", day: today, skipEnvelope: false });
+    if (!inAdvent || todayOpened) return;
+    // Beleži se odmah: ceduljica se otvara samo jednom, i posle osvežavanja stranice.
     markOpened(today);
+    setReading(today);
   };
 
   const explain = (day: number) => {
     if (today === null) return;
     const text =
       day > today
-        ? `Ova ceduljica se otvara ${day}. decembra. Dođi tada.`
-        : opened.has(day)
-          ? `Ceduljica od ${day}. decembra je pročitana. Svaka se otvara samo svog dana.`
-          : `Ceduljica od ${day}. decembra je prošla. Današnja te čeka.`;
+        ? day === today + 1 && todayOpened
+          ? "Sledeća ceduljica stiže u ponoć."
+          : `Ova ceduljica se otvara ${day}. decembra.`
+        : day === today
+          ? "Današnju ceduljicu si već otvorio/la. Sledeća stiže u ponoć."
+          : "Ovaj dan je prošao. Svaka ceduljica se otvara samo svog dana.";
     setToast({ text, day });
   };
 
-  const week = today ? ADVENT_WEEKS.find((w) => today >= w.from && today <= w.to) : undefined;
+  const week = inAdvent ? ADVENT_WEEKS.find((w) => today >= w.from && today <= w.to) : undefined;
   const subtitle =
     today === BEFORE_ADVENT
       ? "Kalendar se otvara 1. decembra. Vidimo se tada."
       : today === AFTER_ADVENT
         ? "Decembar je za nama. Hvala ti što si dolazio/la."
-        : "Svakog dana otvori jednu. Svaka ceduljica se otvara samo svog dana, zato dođi i sutra.";
+        : todayOpened
+          ? today === 31
+            ? "Ovo je bila poslednja ceduljica. Srećna 2027!"
+            : "Današnja ceduljica je pročitana. Vidimo se sutra."
+          : "Svakog dana jedna ceduljica, samo tog dana. Tvoja današnja te čeka.";
 
   // Ako je ponoć prošla dok je ceduljica bila otvorena, ona se sama zatvara.
-  const openNote = view.kind === "note" && view.day === today ? ADVENT_NOTES[view.day - 1] : null;
+  const openNote = reading !== null && reading === today ? ADVENT_NOTES[reading - 1] : null;
 
   return (
     <>
-      <div className="relative mx-auto flex w-full max-w-[460px] flex-col gap-5 px-5 pt-[84px] pb-8">
+      <div className="relative mx-auto flex w-full max-w-[460px] flex-col gap-6 px-5 pt-[84px] pb-8">
         <header className="flex flex-col items-center gap-2 text-center">
           <p className="m-0 text-[12px] font-medium tracking-[2px] text-[#e3b25b] uppercase">
             Decembar {ADVENT.year}.
@@ -69,7 +78,8 @@ export function AdventCalendar() {
             Decembarske <em className="text-[#e3b25b]">ceduljice</em>
           </h1>
           <p className="m-0 max-w-[320px] text-[15px] leading-normal text-[#ead3c4]">{subtitle}</p>
-          {week ? (
+          {todayOpened && today < 31 ? <HeaderCountdown /> : null}
+          {week && !todayOpened ? (
             <p className="m-0 mt-1 rounded-full border border-[#e3b25b]/40 px-3.5 py-1 text-[13px] text-[#f6ebdd]">
               <span className="font-serif text-[16px] italic">{week.name}</span>
               <span className="text-[#ead3c4]"> · {week.sub}</span>
@@ -83,33 +93,16 @@ export function AdventCalendar() {
               key={note.day}
               note={note}
               today={today}
-              opened={opened.has(note.day)}
+              todayOpened={todayOpened}
               shake={toast?.day === note.day}
               onOpen={openToday}
               onExplain={explain}
             />
           ))}
         </div>
-
-        <ul className="m-0 flex list-none flex-wrap justify-center gap-x-4 gap-y-1 p-0 text-[12px] text-[#ead3c4]">
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block size-2.5 rounded-sm bg-[#e3b25b]" aria-hidden="true" /> danas
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block size-2.5 rounded-sm bg-[#fbf6ec]" aria-hidden="true" /> pročitano
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block size-2.5 rounded-sm border border-dashed border-[#ead3c4]/60" aria-hidden="true" /> propušteno
-          </li>
-          <li className="flex items-center gap-1.5">
-            <span className="inline-block size-2.5 rounded-sm border border-[#e3b25b]/50" aria-hidden="true" /> uskoro
-          </li>
-        </ul>
       </div>
 
-      {openNote && view.kind === "note" ? (
-        <NoteReveal note={openNote} text={noteText(openNote)} skipEnvelope={view.skipEnvelope} onClose={close} />
-      ) : null}
+      {openNote ? <NoteReveal note={openNote} text={noteText(openNote)} onClose={close} /> : null}
       {toast ? (
         <div className={styles.toast} role="status">
           {toast.text}
@@ -119,45 +112,78 @@ export function AdventCalendar() {
   );
 }
 
+function HeaderCountdown() {
+  const seconds = useSecondsToNextDay();
+  if (seconds === null) return null;
+  return (
+    <div className={styles.countdown} role="timer" aria-label="Vreme do sledeće ceduljice">
+      <span className={styles.countdownLabel}>Sledeća ceduljica za</span>
+      <span className={`${styles.countdownValue} ${styles.tick}`}>{formatCountdown(seconds)}</span>
+    </div>
+  );
+}
+
+function NextTimer() {
+  const seconds = useSecondsToNextDay();
+  return (
+    <span className={`${styles.nextTimer} ${styles.tick}`}>
+      <svg aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M6 2h12M6 22h12M7 2c0 5 10 6 10 10S7 17 7 22M17 2c0 5-10 6-10 10s10 5 10 10" />
+      </svg>
+      {seconds === null ? "--:--" : formatCountdown(seconds, false)}
+    </span>
+  );
+}
+
 type DayTileProps = {
   note: AdventNote;
   today: number | null;
-  opened: boolean;
+  todayOpened: boolean;
   shake: boolean;
   onOpen: () => void;
   onExplain: (day: number) => void;
 };
 
-function DayTile({ note, today, opened, shake, onOpen, onExplain }: DayTileProps) {
+function DayTile({ note, today, todayOpened, shake, onOpen, onExplain }: DayTileProps) {
   const { day, special } = note;
   const wide = day === 31 ? styles.tileWide : "";
   const shakeCls = shake ? styles.tileShake : "";
 
-  // Pre hidratacije (i bez JavaScript-a) sva polja su zatvorena.
-  const state = today === null || day > today ? "locked" : day === today ? "today" : opened ? "opened" : "missed";
+  // Pre hidratacije (i bez JavaScript-a) sva polja su zaključana.
+  const state =
+    today === null || day > today
+      ? day === (today ?? 0) + 1 && todayOpened
+        ? "next"
+        : "locked"
+      : day === today && !todayOpened
+        ? "gift"
+        : "past";
 
-  if (state === "today") {
+  if (state === "gift") {
     return (
       <button
         type="button"
         onClick={onOpen}
         aria-label={`Otvori današnju ceduljicu, ${day}. decembar`}
-        className={`${styles.tile} ${styles.tileToday} ${opened ? styles.tileTodayOpened : ""} ${wide}`}
+        className={`${styles.tile} ${styles.tileGift} ${wide}`}
       >
-        <span className={`${styles.todaySeal} font-serif`}>{day}</span>
+        <span className={styles.ribbonV} />
+        <span className={styles.ribbonH} />
+        <svg aria-hidden="true" width="34" height="18" viewBox="0 0 34 18" className={styles.bow}>
+          <path d="M17 15 C 9 2, 1 4, 4 11 C 6 16, 13 15, 17 15 Z" fill="#B23A48" />
+          <path d="M17 15 C 25 2, 33 4, 30 11 C 28 16, 21 15, 17 15 Z" fill="#B23A48" />
+          <circle cx="17" cy="14" r="3.5" fill="#8E2B36" />
+        </svg>
+        <span className={styles.giftTag}>{day}</span>
       </button>
     );
   }
 
-  const cls = {
-    locked: styles.tileLocked,
-    opened: styles.tileOpened,
-    missed: styles.tileMissed,
-  }[state];
+  const cls = { locked: styles.tileLocked, next: styles.tileNext, past: styles.tilePast }[state];
   const aria = {
-    locked: `${day}. decembar, otvara se tog dana`,
-    opened: `${day}. decembar, pročitano`,
-    missed: `${day}. decembar, prošlo`,
+    locked: `${day}. decembar, zaključano`,
+    next: `${day}. decembar, otvara se u ponoć`,
+    past: `${day}. decembar, prošlo`,
   }[state];
 
   return (
@@ -169,20 +195,16 @@ function DayTile({ note, today, opened, shake, onOpen, onExplain }: DayTileProps
       className={`${styles.tile} ${cls} ${wide} ${shakeCls}`}
     >
       <span className={styles.num}>{day}</span>
-      {special ? <Star color={state === "opened" ? "#C9972E" : "#E3B25B"} /> : null}
-      {state === "opened" ? (
-        <svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" className="absolute bottom-1.5 left-1.5" fill="none" stroke="#8e2b36" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round">
-          <path d="M5 12.5l4.5 4.5L19 7.5" />
-        </svg>
-      ) : null}
+      {state === "next" ? <NextTimer /> : null}
+      {special && state !== "next" ? <Star /> : null}
     </button>
   );
 }
 
-function Star({ color }: { color: string }) {
+function Star() {
   return (
-    <svg aria-hidden="true" width="11" height="11" viewBox="0 0 24 24" className={styles.star}>
-      <path d="M12 2l2.6 6.9 7.4.4-5.8 4.6 2 7.1-6.2-4.1-6.2 4.1 2-7.1-5.8-4.6 7.4-.4z" fill={color} />
+    <svg aria-hidden="true" width="10" height="10" viewBox="0 0 24 24" className={styles.star}>
+      <path d="M12 2l2.6 6.9 7.4.4-5.8 4.6 2 7.1-6.2-4.1-6.2 4.1 2-7.1-5.8-4.6 7.4-.4z" fill="rgba(227,178,91,.55)" />
     </svg>
   );
 }
